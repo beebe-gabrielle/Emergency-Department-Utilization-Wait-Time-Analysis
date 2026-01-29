@@ -3,3 +3,19 @@
 </p>
 
 # Emergency Department Utilization Wait Time Analysis
+
+#### Breaif Description, link to visual:
+
+### (__insert dashboard image)
+
+# Metrics and Dimensions
+
+* 
+*
+*
+*
+*
+
+# Summary of Insights
+
+# Recommendations & Next Steps
