@@ -1,5 +1,5 @@
 <p align="center">
-<img width="312" height="152" alt="image" src="https://github.com/user-attachments/assets/093b6839-b91d-4baf-b565-5bbf85e71d55" />
+<img width="458" height="144" alt="image" src="https://github.com/user-attachments/assets/6e3c9fc4-b774-45ce-8db5-d477f35ecc0c" />
 </p>
 
 # Emergency Department Utilization Wait Time Analysis
